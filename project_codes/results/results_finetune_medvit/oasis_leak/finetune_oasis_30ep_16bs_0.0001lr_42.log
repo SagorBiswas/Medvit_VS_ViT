@@ -1,0 +1,57 @@
+============================================================
+Fine-tuning MedViT_base on OASIS
+============================================================
+Device: cuda:1
+Epochs: 30 | Batch: 16 | LR: 0.0001 | WD: 0.05
+Warmup: 5 | Label Smoothing: 0.1
+Classes: 4 | Checkpoint: base_ckpt/MedViT_base_im1k.pth
+Optimizer: AdamW (backbone_lr=1.0e-05, head_lr=1.0e-04)
+Scheduler: Cosine with 5 warmup epochs
+Train: 7590, Val: 949, Test: 949
+
+Epoch [1/30]  Loss: 0.9305  Train Acc: 69.84%  Val AUC: 0.9813  Val Acc: 87.88%  LR: 2.00e-05
+  -> Saved best model (Val AUC: 0.9813)
+Epoch [2/30]  Loss: 0.6499  Train Acc: 86.12%  Val AUC: 0.9995  Val Acc: 99.05%  LR: 4.00e-05
+  -> Saved best model (Val AUC: 0.9995)
+Epoch [3/30]  Loss: 0.5558  Train Acc: 91.50%  Val AUC: 0.9991  Val Acc: 98.84%  LR: 6.00e-05
+Epoch [4/30]  Loss: 0.5196  Train Acc: 93.45%  Val AUC: 0.9996  Val Acc: 98.63%  LR: 8.00e-05
+  -> Saved best model (Val AUC: 0.9996)
+Epoch [5/30]  Loss: 0.4993  Train Acc: 94.20%  Val AUC: 1.0000  Val Acc: 99.26%  LR: 1.00e-04
+  [Checkpoint] Epoch 5 Test AUC: 0.9999  Test Acc: 99.05%
+  -> Saved best model (Val AUC: 1.0000)
+Epoch [6/30]  Loss: 0.4672  Train Acc: 95.94%  Val AUC: 1.0000  Val Acc: 99.89%  LR: 9.96e-05
+  -> Saved best model (Val AUC: 1.0000)
+Epoch [7/30]  Loss: 0.4421  Train Acc: 96.81%  Val AUC: 1.0000  Val Acc: 99.89%  LR: 9.84e-05
+Epoch [8/30]  Loss: 0.4207  Train Acc: 97.46%  Val AUC: 1.0000  Val Acc: 99.58%  LR: 9.65e-05
+Epoch [9/30]  Loss: 0.4140  Train Acc: 97.86%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 9.38e-05
+Epoch [10/30]  Loss: 0.4052  Train Acc: 98.13%  Val AUC: 1.0000  Val Acc: 99.79%  LR: 9.05e-05
+  [Checkpoint] Epoch 10 Test AUC: 1.0000  Test Acc: 99.58%
+Epoch [11/30]  Loss: 0.3927  Train Acc: 98.68%  Val AUC: 1.0000  Val Acc: 99.89%  LR: 8.64e-05
+Epoch [12/30]  Loss: 0.3853  Train Acc: 98.84%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 8.19e-05
+Epoch [13/30]  Loss: 0.3822  Train Acc: 98.96%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 7.68e-05
+Epoch [14/30]  Loss: 0.3791  Train Acc: 99.20%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 7.13e-05
+Epoch [15/30]  Loss: 0.3827  Train Acc: 98.97%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 6.55e-05
+  [Checkpoint] Epoch 15 Test AUC: 1.0000  Test Acc: 100.00%
+Epoch [16/30]  Loss: 0.3747  Train Acc: 99.33%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 5.94e-05
+Epoch [17/30]  Loss: 0.3708  Train Acc: 99.47%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 5.31e-05
+Epoch [18/30]  Loss: 0.3713  Train Acc: 99.51%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 4.69e-05
+Epoch [19/30]  Loss: 0.3683  Train Acc: 99.54%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 4.06e-05
+Epoch [20/30]  Loss: 0.3655  Train Acc: 99.72%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 3.45e-05
+  [Checkpoint] Epoch 20 Test AUC: 1.0000  Test Acc: 100.00%
+Epoch [21/30]  Loss: 0.3647  Train Acc: 99.76%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 2.87e-05
+Epoch [22/30]  Loss: 0.3641  Train Acc: 99.82%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 2.32e-05
+Epoch [23/30]  Loss: 0.3639  Train Acc: 99.80%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 1.81e-05
+Epoch [24/30]  Loss: 0.3630  Train Acc: 99.87%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 1.36e-05
+Epoch [25/30]  Loss: 0.3622  Train Acc: 99.80%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 9.55e-06
+  [Checkpoint] Epoch 25 Test AUC: 1.0000  Test Acc: 100.00%
+Epoch [26/30]  Loss: 0.3613  Train Acc: 99.88%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 6.18e-06
+Epoch [27/30]  Loss: 0.3620  Train Acc: 99.84%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 3.51e-06
+Epoch [28/30]  Loss: 0.3621  Train Acc: 99.88%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 1.57e-06
+Epoch [29/30]  Loss: 0.3595  Train Acc: 99.95%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 3.94e-07
+Epoch [30/30]  Loss: 0.3621  Train Acc: 99.84%  Val AUC: 1.0000  Val Acc: 100.00%  LR: 0.00e+00
+  [Checkpoint] Epoch 30 Test AUC: 1.0000  Test Acc: 100.00%
+
+Fine-tuning complete in 1:55:45
+Best Val AUC: 1.0000  Best Val Acc: 99.89%
+FINAL TEST => AUC: 1.0000  Acc: 100.00%
+Log saved to: results_finetune/oasis/log_oasis_30ep_0.0001lr.json

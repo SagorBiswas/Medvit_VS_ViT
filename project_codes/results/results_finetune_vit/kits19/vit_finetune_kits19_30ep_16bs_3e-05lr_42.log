@@ -1,0 +1,59 @@
+============================================================
+Fine-tuning vit_base_patch16_224 on KITS19
+============================================================
+Device: cuda:2
+Epochs: 30 | Batch: 16 | LR: 3e-05 | WD: 0.05
+Warmup: 5 | Label Smoothing: 0.1
+Model: vit_base_patch16_224 | Classes: 3
+Loading pretrained vit_base_patch16_224 from timm...
+Total params: 85.8M | Trainable: 85.8M
+Optimizer: AdamW (backbone_lr=3.0e-06, head_lr=3.0e-05)
+Scheduler: Cosine with 5 warmup epochs
+Train: 77984, Val: 10005, Test: 9802
+
+Epoch [1/30]  Loss: 0.3892  Train Acc: 94.64%  Val AUC: 0.9957  Val Acc: 97.44%  LR: 6.00e-06
+  -> Saved best model (Val AUC: 0.9957)
+Epoch [2/30]  Loss: 0.3641  Train Acc: 96.34%  Val AUC: 0.9962  Val Acc: 97.43%  LR: 1.20e-05
+  -> Saved best model (Val AUC: 0.9962)
+Epoch [3/30]  Loss: 0.3558  Train Acc: 96.93%  Val AUC: 0.9975  Val Acc: 98.15%  LR: 1.80e-05
+  -> Saved best model (Val AUC: 0.9975)
+Epoch [4/30]  Loss: 0.3507  Train Acc: 97.14%  Val AUC: 0.9978  Val Acc: 98.29%  LR: 2.40e-05
+  -> Saved best model (Val AUC: 0.9978)
+Epoch [5/30]  Loss: 0.3469  Train Acc: 97.33%  Val AUC: 0.9970  Val Acc: 98.10%  LR: 3.00e-05
+  [Checkpoint] Epoch 5 Test AUC: 0.9952  Test Acc: 97.20%
+Epoch [6/30]  Loss: 0.3437  Train Acc: 97.47%  Val AUC: 0.9977  Val Acc: 98.46%  LR: 2.99e-05
+Epoch [7/30]  Loss: 0.3405  Train Acc: 97.64%  Val AUC: 0.9977  Val Acc: 98.40%  LR: 2.95e-05
+Epoch [8/30]  Loss: 0.3384  Train Acc: 97.71%  Val AUC: 0.9974  Val Acc: 98.50%  LR: 2.89e-05
+Epoch [9/30]  Loss: 0.3365  Train Acc: 97.78%  Val AUC: 0.9978  Val Acc: 98.44%  LR: 2.81e-05
+Epoch [10/30]  Loss: 0.3353  Train Acc: 97.83%  Val AUC: 0.9969  Val Acc: 98.02%  LR: 2.71e-05
+  [Checkpoint] Epoch 10 Test AUC: 0.9940  Test Acc: 97.60%
+Epoch [11/30]  Loss: 0.3324  Train Acc: 98.01%  Val AUC: 0.9961  Val Acc: 98.26%  LR: 2.59e-05
+Epoch [12/30]  Loss: 0.3320  Train Acc: 98.03%  Val AUC: 0.9948  Val Acc: 97.42%  LR: 2.46e-05
+Epoch [13/30]  Loss: 0.3307  Train Acc: 98.10%  Val AUC: 0.9975  Val Acc: 98.58%  LR: 2.30e-05
+Epoch [14/30]  Loss: 0.3290  Train Acc: 98.21%  Val AUC: 0.9975  Val Acc: 98.49%  LR: 2.14e-05
+Epoch [15/30]  Loss: 0.3290  Train Acc: 98.17%  Val AUC: 0.9981  Val Acc: 98.35%  LR: 1.96e-05
+  [Checkpoint] Epoch 15 Test AUC: 0.9942  Test Acc: 97.43%
+  -> Saved best model (Val AUC: 0.9981)
+Epoch [16/30]  Loss: 0.3267  Train Acc: 98.29%  Val AUC: 0.9976  Val Acc: 98.29%  LR: 1.78e-05
+Epoch [17/30]  Loss: 0.3255  Train Acc: 98.34%  Val AUC: 0.9957  Val Acc: 98.05%  LR: 1.59e-05
+Epoch [18/30]  Loss: 0.3248  Train Acc: 98.40%  Val AUC: 0.9956  Val Acc: 97.99%  LR: 1.41e-05
+Epoch [19/30]  Loss: 0.3234  Train Acc: 98.47%  Val AUC: 0.9959  Val Acc: 97.99%  LR: 1.22e-05
+Epoch [20/30]  Loss: 0.3227  Train Acc: 98.48%  Val AUC: 0.9958  Val Acc: 98.12%  LR: 1.04e-05
+  [Checkpoint] Epoch 20 Test AUC: 0.9945  Test Acc: 97.38%
+Epoch [21/30]  Loss: 0.3209  Train Acc: 98.59%  Val AUC: 0.9951  Val Acc: 98.08%  LR: 8.61e-06
+Epoch [22/30]  Loss: 0.3210  Train Acc: 98.57%  Val AUC: 0.9943  Val Acc: 98.07%  LR: 6.96e-06
+Epoch [23/30]  Loss: 0.3206  Train Acc: 98.60%  Val AUC: 0.9945  Val Acc: 98.02%  LR: 5.44e-06
+Epoch [24/30]  Loss: 0.3187  Train Acc: 98.69%  Val AUC: 0.9919  Val Acc: 98.18%  LR: 4.07e-06
+Epoch [25/30]  Loss: 0.3193  Train Acc: 98.69%  Val AUC: 0.9929  Val Acc: 98.08%  LR: 2.86e-06
+  [Checkpoint] Epoch 25 Test AUC: 0.9895  Test Acc: 97.33%
+Epoch [26/30]  Loss: 0.3190  Train Acc: 98.68%  Val AUC: 0.9950  Val Acc: 98.08%  LR: 1.86e-06
+Epoch [27/30]  Loss: 0.3178  Train Acc: 98.73%  Val AUC: 0.9948  Val Acc: 98.05%  LR: 1.05e-06
+Epoch [28/30]  Loss: 0.3189  Train Acc: 98.69%  Val AUC: 0.9946  Val Acc: 98.05%  LR: 4.71e-07
+Epoch [29/30]  Loss: 0.3175  Train Acc: 98.75%  Val AUC: 0.9947  Val Acc: 98.03%  LR: 1.18e-07
+Epoch [30/30]  Loss: 0.3189  Train Acc: 98.71%  Val AUC: 0.9947  Val Acc: 98.03%  LR: 0.00e+00
+  [Checkpoint] Epoch 30 Test AUC: 0.9906  Test Acc: 97.26%
+
+Fine-tuning complete in 14:17:22
+Best Val AUC: 0.9981  Best Val Acc: 98.35%
+FINAL TEST => AUC: 0.9942  Acc: 97.43%
+Log saved to: results_finetune_vit/kits19/log_vit_kits19_30ep_3e-05lr.json

@@ -1,0 +1,18 @@
+============================================================
+Fine-tuning MedViT_base on KITS19
+============================================================
+Device: cuda:2
+Epochs: 30 | Batch: 16 | LR: 5e-05 | WD: 0.05
+Warmup: 5 | Label Smoothing: 0.1
+Classes: 3 | Checkpoint: base_ckpt/MedViT_base_im1k.pth
+Optimizer: AdamW (backbone_lr=5.0e-06, head_lr=5.0e-05)
+Scheduler: Cosine with 5 warmup epochs
+Train: 78232, Val: 9779, Test: 9780
+
+Epoch [1/30]  Loss: 0.4238  Train Acc: 93.50%  Val AUC: 0.9832  Val Acc: 96.93%  LR: 1.00e-05
+  -> Saved best model (Val AUC: 0.9832)
+Epoch [2/30]  Loss: 0.3918  Train Acc: 95.57%  Val AUC: 0.9912  Val Acc: 97.50%  LR: 2.00e-05
+  -> Saved best model (Val AUC: 0.9912)
+Epoch [3/30]  Loss: 0.3816  Train Acc: 96.04%  Val AUC: 0.9971  Val Acc: 97.67%  LR: 3.00e-05
+  -> Saved best model (Val AUC: 0.9971)
+Epoch [4/30]  Loss: 0.3757  Train Acc: 96.27%  Val AUC: 0.9888  Val Acc: 97.75%  LR: 4.00e-05

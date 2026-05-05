@@ -1,0 +1,139 @@
+Using device: cuda:3
+Task: binary-class, Channels: 1, Classes: 2
+Train: 546, Val: 78, Test: 156
+Optimizer: ADAMW | LR: 0.005 | Weight Decay: 0.01
+LR Schedule: MultiStepLR milestones=[50, 75], gamma=0.1
+Batch: 16 | Input: 224x224
+
+Starting training for 100 epochs...
+Epoch [1/100]  Train Loss: 1.0288  Train Acc: 60.62%  Val AUC: 0.5000  Val Acc: 0.7308  LR: 0.005000
+  -> Saved best model (Val AUC: 0.5000)
+Epoch [2/100]  Train Loss: 0.7194  Train Acc: 65.93%  Val AUC: 0.3668  Val Acc: 0.7308  LR: 0.005000
+Epoch [3/100]  Train Loss: 0.8009  Train Acc: 68.13%  Val AUC: 0.5397  Val Acc: 0.5641  LR: 0.005000
+  -> Saved best model (Val AUC: 0.5397)
+Epoch [4/100]  Train Loss: 0.9107  Train Acc: 67.03%  Val AUC: 0.4954  Val Acc: 0.7308  LR: 0.005000
+Epoch [5/100]  Train Loss: 0.7829  Train Acc: 67.95%  Val AUC: 0.5138  Val Acc: 0.7308  LR: 0.005000
+Intermediate-Checkpoint : Epoch [5/100] Test AUC: 0.4806  Test Acc: 73.08%  
+Epoch [6/100]  Train Loss: 0.7821  Train Acc: 67.95%  Val AUC: 0.4720  Val Acc: 0.7308  LR: 0.005000
+Epoch [7/100]  Train Loss: 0.6646  Train Acc: 70.15%  Val AUC: 0.5255  Val Acc: 0.7308  LR: 0.005000
+Epoch [8/100]  Train Loss: 0.6122  Train Acc: 71.61%  Val AUC: 0.4833  Val Acc: 0.7308  LR: 0.005000
+Epoch [9/100]  Train Loss: 0.6346  Train Acc: 69.96%  Val AUC: 0.5138  Val Acc: 0.7308  LR: 0.005000
+Epoch [10/100]  Train Loss: 0.6228  Train Acc: 71.43%  Val AUC: 0.5188  Val Acc: 0.7308  LR: 0.005000
+Intermediate-Checkpoint : Epoch [10/100] Test AUC: 0.3960  Test Acc: 73.08%  
+Epoch [11/100]  Train Loss: 0.6033  Train Acc: 72.53%  Val AUC: 0.5514  Val Acc: 0.7308  LR: 0.005000
+  -> Saved best model (Val AUC: 0.5514)
+Epoch [12/100]  Train Loss: 0.6008  Train Acc: 72.89%  Val AUC: 0.5606  Val Acc: 0.7308  LR: 0.005000
+  -> Saved best model (Val AUC: 0.5606)
+Epoch [13/100]  Train Loss: 0.7269  Train Acc: 70.70%  Val AUC: 0.3375  Val Acc: 0.4872  LR: 0.005000
+Epoch [14/100]  Train Loss: 0.7050  Train Acc: 67.40%  Val AUC: 0.3801  Val Acc: 0.7308  LR: 0.005000
+Epoch [15/100]  Train Loss: 0.6610  Train Acc: 69.78%  Val AUC: 0.4586  Val Acc: 0.7308  LR: 0.005000
+Intermediate-Checkpoint : Epoch [15/100] Test AUC: 0.3970  Test Acc: 73.08%  
+Epoch [16/100]  Train Loss: 0.6000  Train Acc: 73.08%  Val AUC: 0.4386  Val Acc: 0.7308  LR: 0.005000
+Epoch [17/100]  Train Loss: 0.5973  Train Acc: 72.34%  Val AUC: 0.4812  Val Acc: 0.7308  LR: 0.005000
+Epoch [18/100]  Train Loss: 0.6026  Train Acc: 73.08%  Val AUC: 0.5472  Val Acc: 0.7308  LR: 0.005000
+Epoch [19/100]  Train Loss: 0.5896  Train Acc: 71.79%  Val AUC: 0.5088  Val Acc: 0.7308  LR: 0.005000
+Epoch [20/100]  Train Loss: 0.5934  Train Acc: 73.08%  Val AUC: 0.5881  Val Acc: 0.7308  LR: 0.005000
+Intermediate-Checkpoint : Epoch [20/100] Test AUC: 0.5315  Test Acc: 73.08%  
+  -> Saved best model (Val AUC: 0.5881)
+Epoch [21/100]  Train Loss: 0.5964  Train Acc: 72.71%  Val AUC: 0.4160  Val Acc: 0.7308  LR: 0.005000
+Epoch [22/100]  Train Loss: 0.6137  Train Acc: 72.71%  Val AUC: 0.5155  Val Acc: 0.7308  LR: 0.005000
+Epoch [23/100]  Train Loss: 0.6365  Train Acc: 70.88%  Val AUC: 0.5004  Val Acc: 0.6026  LR: 0.005000
+Epoch [24/100]  Train Loss: 0.6956  Train Acc: 65.93%  Val AUC: 0.4578  Val Acc: 0.7308  LR: 0.005000
+Epoch [25/100]  Train Loss: 0.6250  Train Acc: 71.43%  Val AUC: 0.4160  Val Acc: 0.7308  LR: 0.005000
+Intermediate-Checkpoint : Epoch [25/100] Test AUC: 0.4160  Test Acc: 73.08%  
+Epoch [26/100]  Train Loss: 0.5998  Train Acc: 71.98%  Val AUC: 0.4971  Val Acc: 0.7308  LR: 0.005000
+Epoch [27/100]  Train Loss: 0.5847  Train Acc: 72.89%  Val AUC: 0.3860  Val Acc: 0.7308  LR: 0.005000
+Epoch [28/100]  Train Loss: 0.5993  Train Acc: 72.53%  Val AUC: 0.4720  Val Acc: 0.7308  LR: 0.005000
+Epoch [29/100]  Train Loss: 0.6262  Train Acc: 70.51%  Val AUC: 0.5781  Val Acc: 0.7308  LR: 0.005000
+Epoch [30/100]  Train Loss: 0.5915  Train Acc: 72.71%  Val AUC: 0.5054  Val Acc: 0.7308  LR: 0.005000
+Intermediate-Checkpoint : Epoch [30/100] Test AUC: 0.4389  Test Acc: 73.08%  
+Epoch [31/100]  Train Loss: 0.5958  Train Acc: 72.71%  Val AUC: 0.2991  Val Acc: 0.7308  LR: 0.005000
+Epoch [32/100]  Train Loss: 0.5867  Train Acc: 73.08%  Val AUC: 0.5113  Val Acc: 0.7308  LR: 0.005000
+Epoch [33/100]  Train Loss: 0.5865  Train Acc: 73.08%  Val AUC: 0.5071  Val Acc: 0.7308  LR: 0.005000
+Epoch [34/100]  Train Loss: 0.5996  Train Acc: 73.44%  Val AUC: 0.3860  Val Acc: 0.7308  LR: 0.005000
+Epoch [35/100]  Train Loss: 0.5943  Train Acc: 72.34%  Val AUC: 0.4486  Val Acc: 0.7308  LR: 0.005000
+Intermediate-Checkpoint : Epoch [35/100] Test AUC: 0.4632  Test Acc: 73.08%  
+Epoch [36/100]  Train Loss: 0.5880  Train Acc: 72.34%  Val AUC: 0.5798  Val Acc: 0.7308  LR: 0.005000
+Epoch [37/100]  Train Loss: 0.5900  Train Acc: 72.16%  Val AUC: 0.5180  Val Acc: 0.7308  LR: 0.005000
+Epoch [38/100]  Train Loss: 0.5929  Train Acc: 73.08%  Val AUC: 0.4470  Val Acc: 0.7308  LR: 0.005000
+Epoch [39/100]  Train Loss: 0.5881  Train Acc: 73.08%  Val AUC: 0.4060  Val Acc: 0.7308  LR: 0.005000
+Epoch [40/100]  Train Loss: 0.5900  Train Acc: 71.61%  Val AUC: 0.4912  Val Acc: 0.7308  LR: 0.005000
+Intermediate-Checkpoint : Epoch [40/100] Test AUC: 0.5061  Test Acc: 73.08%  
+Epoch [41/100]  Train Loss: 0.5863  Train Acc: 73.08%  Val AUC: 0.5635  Val Acc: 0.7308  LR: 0.005000
+Epoch [42/100]  Train Loss: 0.6026  Train Acc: 73.08%  Val AUC: 0.4169  Val Acc: 0.7308  LR: 0.005000
+Epoch [43/100]  Train Loss: 0.6146  Train Acc: 71.25%  Val AUC: 0.5835  Val Acc: 0.7308  LR: 0.005000
+Epoch [44/100]  Train Loss: 0.5831  Train Acc: 73.08%  Val AUC: 0.3805  Val Acc: 0.7308  LR: 0.005000
+Epoch [45/100]  Train Loss: 0.5869  Train Acc: 73.26%  Val AUC: 0.5180  Val Acc: 0.7308  LR: 0.005000
+Intermediate-Checkpoint : Epoch [45/100] Test AUC: 0.5070  Test Acc: 73.08%  
+Epoch [46/100]  Train Loss: 0.5974  Train Acc: 72.34%  Val AUC: 0.5430  Val Acc: 0.7308  LR: 0.005000
+Epoch [47/100]  Train Loss: 0.5955  Train Acc: 73.08%  Val AUC: 0.4465  Val Acc: 0.7308  LR: 0.005000
+Epoch [48/100]  Train Loss: 0.5866  Train Acc: 72.71%  Val AUC: 0.6136  Val Acc: 0.7308  LR: 0.005000
+  -> Saved best model (Val AUC: 0.6136)
+Epoch [49/100]  Train Loss: 0.5857  Train Acc: 73.08%  Val AUC: 0.6504  Val Acc: 0.7308  LR: 0.005000
+  -> Saved best model (Val AUC: 0.6504)
+Epoch [50/100]  Train Loss: 0.5877  Train Acc: 73.08%  Val AUC: 0.6124  Val Acc: 0.7308  LR: 0.000500
+Intermediate-Checkpoint : Epoch [50/100] Test AUC: 0.5213  Test Acc: 73.08%  
+Epoch [51/100]  Train Loss: 0.5853  Train Acc: 73.08%  Val AUC: 0.3797  Val Acc: 0.7308  LR: 0.000500
+Epoch [52/100]  Train Loss: 0.5821  Train Acc: 73.08%  Val AUC: 0.4227  Val Acc: 0.7308  LR: 0.000500
+Epoch [53/100]  Train Loss: 0.5831  Train Acc: 73.08%  Val AUC: 0.4018  Val Acc: 0.7308  LR: 0.000500
+Epoch [54/100]  Train Loss: 0.5852  Train Acc: 73.08%  Val AUC: 0.3734  Val Acc: 0.7308  LR: 0.000500
+Epoch [55/100]  Train Loss: 0.5823  Train Acc: 73.08%  Val AUC: 0.6028  Val Acc: 0.7308  LR: 0.000500
+Intermediate-Checkpoint : Epoch [55/100] Test AUC: 0.5633  Test Acc: 73.08%  
+Epoch [56/100]  Train Loss: 0.5844  Train Acc: 73.08%  Val AUC: 0.5422  Val Acc: 0.7308  LR: 0.000500
+Epoch [57/100]  Train Loss: 0.5832  Train Acc: 73.08%  Val AUC: 0.3847  Val Acc: 0.7308  LR: 0.000500
+Epoch [58/100]  Train Loss: 0.5865  Train Acc: 73.08%  Val AUC: 0.4006  Val Acc: 0.7308  LR: 0.000500
+Epoch [59/100]  Train Loss: 0.5835  Train Acc: 73.08%  Val AUC: 0.3914  Val Acc: 0.7308  LR: 0.000500
+Epoch [60/100]  Train Loss: 0.5835  Train Acc: 73.08%  Val AUC: 0.4578  Val Acc: 0.7308  LR: 0.000500
+Intermediate-Checkpoint : Epoch [60/100] Test AUC: 0.3979  Test Acc: 73.08%  
+Epoch [61/100]  Train Loss: 0.5821  Train Acc: 73.08%  Val AUC: 0.5810  Val Acc: 0.7308  LR: 0.000500
+Epoch [62/100]  Train Loss: 0.5820  Train Acc: 73.08%  Val AUC: 0.4854  Val Acc: 0.7308  LR: 0.000500
+Epoch [63/100]  Train Loss: 0.5852  Train Acc: 73.08%  Val AUC: 0.4937  Val Acc: 0.7308  LR: 0.000500
+Epoch [64/100]  Train Loss: 0.5838  Train Acc: 73.08%  Val AUC: 0.4181  Val Acc: 0.7308  LR: 0.000500
+Epoch [65/100]  Train Loss: 0.5841  Train Acc: 73.08%  Val AUC: 0.5597  Val Acc: 0.7308  LR: 0.000500
+Intermediate-Checkpoint : Epoch [65/100] Test AUC: 0.4954  Test Acc: 73.08%  
+Epoch [66/100]  Train Loss: 0.5819  Train Acc: 73.08%  Val AUC: 0.4294  Val Acc: 0.7308  LR: 0.000500
+Epoch [67/100]  Train Loss: 0.5835  Train Acc: 73.08%  Val AUC: 0.4887  Val Acc: 0.7308  LR: 0.000500
+Epoch [68/100]  Train Loss: 0.5841  Train Acc: 73.08%  Val AUC: 0.5234  Val Acc: 0.7308  LR: 0.000500
+Epoch [69/100]  Train Loss: 0.5805  Train Acc: 73.08%  Val AUC: 0.4791  Val Acc: 0.7308  LR: 0.000500
+Epoch [70/100]  Train Loss: 0.5853  Train Acc: 73.08%  Val AUC: 0.4662  Val Acc: 0.7308  LR: 0.000500
+Intermediate-Checkpoint : Epoch [70/100] Test AUC: 0.5238  Test Acc: 73.08%  
+Epoch [71/100]  Train Loss: 0.5851  Train Acc: 73.08%  Val AUC: 0.4574  Val Acc: 0.7308  LR: 0.000500
+Epoch [72/100]  Train Loss: 0.5817  Train Acc: 73.08%  Val AUC: 0.5046  Val Acc: 0.7308  LR: 0.000500
+Epoch [73/100]  Train Loss: 0.5840  Train Acc: 73.08%  Val AUC: 0.5802  Val Acc: 0.7308  LR: 0.000500
+Epoch [74/100]  Train Loss: 0.5821  Train Acc: 73.08%  Val AUC: 0.3947  Val Acc: 0.7308  LR: 0.000500
+Epoch [75/100]  Train Loss: 0.5833  Train Acc: 73.08%  Val AUC: 0.4432  Val Acc: 0.7308  LR: 0.000050
+Intermediate-Checkpoint : Epoch [75/100] Test AUC: 0.4331  Test Acc: 73.08%  
+Epoch [76/100]  Train Loss: 0.5818  Train Acc: 73.08%  Val AUC: 0.5556  Val Acc: 0.7308  LR: 0.000050
+Epoch [77/100]  Train Loss: 0.5830  Train Acc: 73.08%  Val AUC: 0.4987  Val Acc: 0.7308  LR: 0.000050
+Epoch [78/100]  Train Loss: 0.5833  Train Acc: 73.08%  Val AUC: 0.5752  Val Acc: 0.7308  LR: 0.000050
+Epoch [79/100]  Train Loss: 0.5848  Train Acc: 73.08%  Val AUC: 0.6086  Val Acc: 0.7308  LR: 0.000050
+Epoch [80/100]  Train Loss: 0.5848  Train Acc: 73.08%  Val AUC: 0.4975  Val Acc: 0.7308  LR: 0.000050
+Intermediate-Checkpoint : Epoch [80/100] Test AUC: 0.4679  Test Acc: 73.08%  
+Epoch [81/100]  Train Loss: 0.5820  Train Acc: 73.08%  Val AUC: 0.4536  Val Acc: 0.7308  LR: 0.000050
+Epoch [82/100]  Train Loss: 0.5818  Train Acc: 73.08%  Val AUC: 0.5539  Val Acc: 0.7308  LR: 0.000050
+Epoch [83/100]  Train Loss: 0.5827  Train Acc: 73.08%  Val AUC: 0.5948  Val Acc: 0.7308  LR: 0.000050
+Epoch [84/100]  Train Loss: 0.5833  Train Acc: 73.08%  Val AUC: 0.5155  Val Acc: 0.7308  LR: 0.000050
+Epoch [85/100]  Train Loss: 0.5815  Train Acc: 73.08%  Val AUC: 0.5380  Val Acc: 0.7308  LR: 0.000050
+Intermediate-Checkpoint : Epoch [85/100] Test AUC: 0.5148  Test Acc: 73.08%  
+Epoch [86/100]  Train Loss: 0.5820  Train Acc: 73.08%  Val AUC: 0.5764  Val Acc: 0.7308  LR: 0.000050
+Epoch [87/100]  Train Loss: 0.5841  Train Acc: 73.08%  Val AUC: 0.4616  Val Acc: 0.7308  LR: 0.000050
+Epoch [88/100]  Train Loss: 0.5828  Train Acc: 73.08%  Val AUC: 0.4799  Val Acc: 0.7308  LR: 0.000050
+Epoch [89/100]  Train Loss: 0.5822  Train Acc: 73.08%  Val AUC: 0.4499  Val Acc: 0.7308  LR: 0.000050
+Epoch [90/100]  Train Loss: 0.5833  Train Acc: 73.08%  Val AUC: 0.4825  Val Acc: 0.7308  LR: 0.000050
+Intermediate-Checkpoint : Epoch [90/100] Test AUC: 0.4073  Test Acc: 73.08%  
+Epoch [91/100]  Train Loss: 0.5821  Train Acc: 73.08%  Val AUC: 0.4854  Val Acc: 0.7308  LR: 0.000050
+Epoch [92/100]  Train Loss: 0.5826  Train Acc: 73.08%  Val AUC: 0.4499  Val Acc: 0.7308  LR: 0.000050
+Epoch [93/100]  Train Loss: 0.5820  Train Acc: 73.08%  Val AUC: 0.4511  Val Acc: 0.7308  LR: 0.000050
+Epoch [94/100]  Train Loss: 0.5831  Train Acc: 73.08%  Val AUC: 0.4733  Val Acc: 0.7308  LR: 0.000050
+Epoch [95/100]  Train Loss: 0.5823  Train Acc: 73.08%  Val AUC: 0.5004  Val Acc: 0.7308  LR: 0.000050
+Intermediate-Checkpoint : Epoch [95/100] Test AUC: 0.4746  Test Acc: 73.08%  
+Epoch [96/100]  Train Loss: 0.5827  Train Acc: 73.08%  Val AUC: 0.4327  Val Acc: 0.7308  LR: 0.000050
+Epoch [97/100]  Train Loss: 0.5801  Train Acc: 73.08%  Val AUC: 0.6136  Val Acc: 0.7308  LR: 0.000050
+Epoch [98/100]  Train Loss: 0.5820  Train Acc: 73.08%  Val AUC: 0.4411  Val Acc: 0.7308  LR: 0.000050
+Epoch [99/100]  Train Loss: 0.5833  Train Acc: 73.08%  Val AUC: 0.5426  Val Acc: 0.7308  LR: 0.000050
+Epoch [100/100]  Train Loss: 0.5842  Train Acc: 73.08%  Val AUC: 0.4783  Val Acc: 0.7308  LR: 0.000050
+Intermediate-Checkpoint : Epoch [100/100] Test AUC: 0.4697  Test Acc: 73.08%  
+
+Training complete in 0:30:04
+Best Val AUC: 0.6504
+Test AUC: 0.5572  Test Acc: 0.7308

@@ -1,0 +1,27 @@
+Using device: cuda:1
+Task: multi-class, Channels: 1, Classes: 4
+Train: 97477, Val: 10832, Test: 1000
+Optimizer: ADAMW | LR: 0.005 | Weight Decay: 0.01
+LR Schedule: MultiStepLR milestones=[50, 75], gamma=0.1
+Batch: 32 | Input: 224x224
+
+Starting training for 100 epochs...
+Epoch [1/100]  Train Loss: 1.1935  Train Acc: 46.19%  Val AUC: 0.5581  Val Acc: 0.4721  LR: 0.005000
+  -> Saved best model (Val AUC: 0.5581)
+Epoch [2/100]  Train Loss: 1.1582  Train Acc: 46.96%  Val AUC: 0.5328  Val Acc: 0.4721  LR: 0.005000
+Epoch [3/100]  Train Loss: 1.1614  Train Acc: 46.98%  Val AUC: 0.4887  Val Acc: 0.4721  LR: 0.005000
+Epoch [4/100]  Train Loss: 1.1629  Train Acc: 46.99%  Val AUC: 0.5081  Val Acc: 0.4721  LR: 0.005000
+Epoch [5/100]  Train Loss: 1.1631  Train Acc: 47.03%  Val AUC: 0.5205  Val Acc: 0.4721  LR: 0.005000
+Intermediate-Checkpoint : Epoch [5/100] Test AUC: 0.5492  Test Acc: 25.00%  
+Epoch [6/100]  Train Loss: 1.1629  Train Acc: 46.94%  Val AUC: 0.4863  Val Acc: 0.4721  LR: 0.005000
+Epoch [7/100]  Train Loss: 1.1632  Train Acc: 46.88%  Val AUC: 0.5356  Val Acc: 0.4721  LR: 0.005000
+Epoch [8/100]  Train Loss: 1.1625  Train Acc: 46.99%  Val AUC: 0.4993  Val Acc: 0.4721  LR: 0.005000
+Epoch [9/100]  Train Loss: 1.1629  Train Acc: 46.93%  Val AUC: 0.5131  Val Acc: 0.4721  LR: 0.005000
+Epoch [10/100]  Train Loss: 1.1621  Train Acc: 47.13%  Val AUC: 0.4868  Val Acc: 0.4721  LR: 0.005000
+Intermediate-Checkpoint : Epoch [10/100] Test AUC: 0.5128  Test Acc: 25.00%  
+Epoch [11/100]  Train Loss: 1.1627  Train Acc: 46.95%  Val AUC: 0.5252  Val Acc: 0.4721  LR: 0.005000
+Epoch [12/100]  Train Loss: 1.1626  Train Acc: 46.99%  Val AUC: 0.4581  Val Acc: 0.4721  LR: 0.005000
+Epoch [13/100]  Train Loss: 1.1627  Train Acc: 47.04%  Val AUC: 0.4539  Val Acc: 0.4721  LR: 0.005000
+Epoch [14/100]  Train Loss: 1.1628  Train Acc: 47.02%  Val AUC: 0.4390  Val Acc: 0.4721  LR: 0.005000
+Epoch [15/100]  Train Loss: 1.1621  Train Acc: 47.15%  Val AUC: 0.5326  Val Acc: 0.4721  LR: 0.005000
+Intermediate-Checkpoint : Epoch [15/100] Test AUC: 0.5070  Test Acc: 25.00%  

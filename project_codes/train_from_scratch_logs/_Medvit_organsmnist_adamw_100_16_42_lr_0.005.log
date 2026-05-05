@@ -1,0 +1,8 @@
+Using device: cuda:3
+Task: multi-class, Channels: 1, Classes: 11
+Train: 13932, Val: 2452, Test: 8827
+Optimizer: ADAMW | LR: 0.005 | Weight Decay: 0.01
+LR Schedule: MultiStepLR milestones=[50, 75], gamma=0.1
+Batch: 16 | Input: 224x224
+
+Starting training for 100 epochs...

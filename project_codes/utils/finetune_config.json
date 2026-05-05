@@ -1,0 +1,67 @@
+{
+  "_description": "Finetuning configurations for MedViT_base (pretrained on ImageNet-1K) on real-world medical datasets",
+  "_checkpoint": "base_ckpt/MedViT_base_im1k.pth",
+
+  "common": {
+    "optimizer": "adamw",
+    "weight_decay": 0.01,
+    "lr_scheduler": "cosine",
+    "warmup_epochs": 5,
+    "seed": 42,
+    "num_workers": 4,
+    "input_size": 224,
+    "augmentation": "augmix",
+    "label_smoothing": 0.1
+  },
+
+  "isic": {
+    "dataset_name": "ISIC Skin Cancer 9 Classes",
+    "task": "multi-class",
+    "num_classes": 9,
+    "epochs": 30,
+    "batch_size": 16,
+    "lr": 1e-4,
+    "weight_decay": 0.05,
+    "train_val_split": 0.85,
+    "notes": "Small dataset (~2200 train), high weight_decay to prevent overfitting"
+  },
+
+  "oasis": {
+    "dataset_name": "OASIS Brain MRI Dementia",
+    "task": "multi-class",
+    "num_classes": 4,
+    "epochs": 30,
+    "batch_size": 16,
+    "lr": 1e-4,
+    "weight_decay": 0.05,
+    "train_val_split": 0.8,
+    "test_split": 0.1,
+    "notes": "~9500 images, no predefined train/test split - script creates 80/10/10 split"
+  },
+
+  "kits19": {
+    "dataset_name": "KiTS19 Kidney Tumor CT Slices",
+    "task": "multi-class",
+    "num_classes": 3,
+    "classes": ["background", "kidney", "tumor"],
+    "epochs": 30,
+    "batch_size": 16,
+    "lr": 5e-5,
+    "weight_decay": 0.05,
+    "train_val_split": 0.8,
+    "test_split": 0.1,
+    "notes": "3D NIfTI segmentation masks converted to 2D slice-level classification. Requires preprocessing step."
+  },
+
+  "mimic_cxr": {
+    "dataset_name": "MIMIC-CXR Chest X-ray (Kaggle subset)",
+    "task": "multi-class",
+    "num_classes": 2,
+    "classes": ["normal", "abnormal"],
+    "epochs": 20,
+    "batch_size": 8,
+    "lr": 5e-5,
+    "weight_decay": 0.01,
+    "notes": "86K images. batch_size=8 for 12GB GPU. Labels derived from radiology report text."
+  }
+}

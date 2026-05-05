@@ -1,0 +1,72 @@
+============================================================
+Fine-tuning MedViT_base on tissuemnist
+============================================================
+Device: cuda:0
+Task: multi-class | Classes: 8 | Channels: 1
+Epochs: 20 | Batch: 16 | LR: 0.0001 | WD: 0.01
+Warmup: 3 | Label Smoothing: 0.1
+Checkpoint: base_ckpt/MedViT_base_im1k.pth
+Train: 165466, Val: 23640, Test: 47280
+Optimizer: AdamW (backbone_lr=1.0e-05, head_lr=1.0e-04)
+Scheduler: Cosine with 3 warmup epochs
+
+Epoch [1/20]  Loss: 1.4426  Train Acc: 54.48%  Val AUC: 0.9017  Val Acc: 0.6247  LR: 3.33e-05
+============================================================
+Fine-tuning MedViT_base on tissuemnist
+============================================================
+Device: cuda:0
+Task: multi-class | Classes: 8 | Channels: 1
+Epochs: 20 | Batch: 16 | LR: 0.0001 | WD: 0.01
+Warmup: 3 | Label Smoothing: 0.1
+Checkpoint: base_ckpt/MedViT_base_im1k.pth
+Train: 165466, Val: 23640, Test: 47280
+Optimizer: AdamW (backbone_lr=1.0e-05, head_lr=1.0e-04)
+Scheduler: Cosine with 3 warmup epochs
+
+Epoch [1/20]  Loss: 1.4413  Train Acc: 54.48%  Val AUC: 0.9014  Val Acc: 0.6226  LR: 3.33e-05
+  -> Saved best model (Val AUC: 0.9014)
+Epoch [2/20]  Loss: 1.3059  Train Acc: 60.14%  Val AUC: 0.9169  Val Acc: 0.6546  LR: 6.67e-05
+  -> Saved best model (Val AUC: 0.9169)
+Epoch [3/20]  Loss: 1.2579  Train Acc: 62.66%  Val AUC: 0.9209  Val Acc: 0.6652  LR: 1.00e-04
+  -> Saved best model (Val AUC: 0.9209)
+Epoch [4/20]  Loss: 1.2160  Train Acc: 64.94%  Val AUC: 0.9323  Val Acc: 0.6937  LR: 9.91e-05
+  -> Saved best model (Val AUC: 0.9323)
+Epoch [5/20]  Loss: 1.1864  Train Acc: 66.46%  Val AUC: 0.9325  Val Acc: 0.6893  LR: 9.66e-05
+  [Checkpoint] Epoch 5 Test AUC: 0.9339  Test Acc: 69.01%
+  -> Saved best model (Val AUC: 0.9325)
+Epoch [6/20]  Loss: 1.1643  Train Acc: 67.59%  Val AUC: 0.9364  Val Acc: 0.7010  LR: 9.25e-05
+  -> Saved best model (Val AUC: 0.9364)
+Epoch [7/20]  Loss: 1.1448  Train Acc: 68.56%  Val AUC: 0.9406  Val Acc: 0.7132  LR: 8.70e-05
+  -> Saved best model (Val AUC: 0.9406)
+Epoch [8/20]  Loss: 1.1257  Train Acc: 69.35%  Val AUC: 0.9434  Val Acc: 0.7222  LR: 8.01e-05
+  -> Saved best model (Val AUC: 0.9434)
+Epoch [9/20]  Loss: 1.1111  Train Acc: 70.23%  Val AUC: 0.9439  Val Acc: 0.7267  LR: 7.23e-05
+  -> Saved best model (Val AUC: 0.9439)
+Epoch [10/20]  Loss: 1.0969  Train Acc: 70.86%  Val AUC: 0.9448  Val Acc: 0.7288  LR: 6.37e-05
+  [Checkpoint] Epoch 10 Test AUC: 0.9457  Test Acc: 72.81%
+  -> Saved best model (Val AUC: 0.9448)
+Epoch [11/20]  Loss: 1.0825  Train Acc: 71.65%  Val AUC: 0.9475  Val Acc: 0.7327  LR: 5.46e-05
+  -> Saved best model (Val AUC: 0.9475)
+Epoch [12/20]  Loss: 1.0726  Train Acc: 72.34%  Val AUC: 0.9483  Val Acc: 0.7373  LR: 4.54e-05
+  -> Saved best model (Val AUC: 0.9483)
+Epoch [13/20]  Loss: 1.0612  Train Acc: 72.74%  Val AUC: 0.9505  Val Acc: 0.7443  LR: 3.63e-05
+  -> Saved best model (Val AUC: 0.9505)
+Epoch [14/20]  Loss: 1.0525  Train Acc: 73.17%  Val AUC: 0.9486  Val Acc: 0.7401  LR: 2.77e-05
+Epoch [15/20]  Loss: 1.0429  Train Acc: 73.61%  Val AUC: 0.9510  Val Acc: 0.7445  LR: 1.99e-05
+  [Checkpoint] Epoch 15 Test AUC: 0.9510  Test Acc: 74.63%
+  -> Saved best model (Val AUC: 0.9510)
+Epoch [16/20]  Loss: 1.0358  Train Acc: 73.99%  Val AUC: 0.9522  Val Acc: 0.7493  LR: 1.30e-05
+  -> Saved best model (Val AUC: 0.9522)
+Epoch [17/20]  Loss: 1.0314  Train Acc: 74.12%  Val AUC: 0.9518  Val Acc: 0.7504  LR: 7.49e-06
+Epoch [18/20]  Loss: 1.0291  Train Acc: 74.34%  Val AUC: 0.9523  Val Acc: 0.7520  LR: 3.38e-06
+  -> Saved best model (Val AUC: 0.9523)
+Epoch [19/20]  Loss: 1.0271  Train Acc: 74.39%  Val AUC: 0.9526  Val Acc: 0.7501  LR: 8.51e-07
+  -> Saved best model (Val AUC: 0.9526)
+Epoch [20/20]  Loss: 1.0274  Train Acc: 74.32%  Val AUC: 0.9526  Val Acc: 0.7522  LR: 0.00e+00
+  [Checkpoint] Epoch 20 Test AUC: 0.9528  Test Acc: 75.30%
+  -> Saved best model (Val AUC: 0.9526)
+
+Fine-tuning complete in 1 day, 4:34:15
+Best Val AUC: 0.9526  Best Val Acc: 0.7522
+FINAL TEST => AUC: 0.9528  Acc: 75.30%
+Log saved to: results_finetune_mdmnist/tissuemnist/log_tissuemnist_20ep_0.0001lr.json

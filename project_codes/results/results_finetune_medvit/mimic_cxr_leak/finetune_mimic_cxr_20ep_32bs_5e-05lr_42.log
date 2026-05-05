@@ -1,0 +1,18 @@
+============================================================
+Fine-tuning MedViT_base on MIMIC_CXR
+============================================================
+Device: cuda:3
+Epochs: 20 | Batch: 32 | LR: 5e-05 | WD: 0.01
+Warmup: 3 | Label Smoothing: 0.1
+Classes: 2 | Checkpoint: base_ckpt/MedViT_base_im1k.pth
+============================================================
+Fine-tuning MedViT_base on MIMIC_CXR
+============================================================
+Device: cuda:3
+Epochs: 20 | Batch: 32 | LR: 5e-05 | WD: 0.01
+Warmup: 3 | Label Smoothing: 0.1
+Classes: 2 | Checkpoint: base_ckpt/MedViT_base_im1k.pth
+Optimizer: AdamW (backbone_lr=5.0e-06, head_lr=5.0e-05)
+Scheduler: Cosine with 3 warmup epochs
+Train: 69252, Val: 8656, Test: 8657
+

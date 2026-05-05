@@ -1,0 +1,62 @@
+{
+  "_description": "Finetuning configurations for ViT-Base/16 (pretrained on ImageNet-1K) on real-world medical datasets",
+  "_model": "vit_base_patch16_224 (timm, 85.8M params)",
+
+  "common": {
+    "optimizer": "adamw",
+    "weight_decay": 0.01,
+    "lr_scheduler": "cosine",
+    "warmup_epochs": 5,
+    "seed": 42,
+    "num_workers": 4,
+    "input_size": 224,
+    "augmentation": "augmix",
+    "label_smoothing": 0.1
+  },
+
+  "isic": {
+    "dataset_name": "ISIC Skin Cancer 9 Classes",
+    "task": "multi-class",
+    "num_classes": 9,
+    "epochs": 30,
+    "batch_size": 16,
+    "lr": 5e-5,
+    "weight_decay": 0.05,
+    "notes": "Small dataset (~2200 train). ViT needs lower LR than MedViT due to lack of inductive bias."
+  },
+
+  "oasis": {
+    "dataset_name": "OASIS Brain MRI Dementia",
+    "task": "multi-class",
+    "num_classes": 4,
+    "epochs": 30,
+    "batch_size": 16,
+    "lr": 5e-5,
+    "weight_decay": 0.05,
+    "notes": "~9500 images, 80/10/10 split created by script."
+  },
+
+  "kits19": {
+    "dataset_name": "KiTS19 Kidney Tumor CT Slices",
+    "task": "multi-class",
+    "num_classes": 3,
+    "classes": ["background", "kidney", "tumor"],
+    "epochs": 30,
+    "batch_size": 16,
+    "lr": 3e-5,
+    "weight_decay": 0.05,
+    "notes": "3D NIfTI segmentation masks converted to 2D slice-level classification."
+  },
+
+  "mimic_cxr": {
+    "dataset_name": "MIMIC-CXR Chest X-ray",
+    "task": "binary",
+    "num_classes": 2,
+    "classes": ["normal", "abnormal"],
+    "epochs": 20,
+    "batch_size": 8,
+    "lr": 3e-5,
+    "weight_decay": 0.01,
+    "notes": "86K images. batch_size=8 for 12GB GPU. Labels from radiology report text."
+  }
+}

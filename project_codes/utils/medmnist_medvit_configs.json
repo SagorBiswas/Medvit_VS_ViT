@@ -1,0 +1,65 @@
+{
+  "_description": "Finetuning configurations for MedViT_base (pretrained on ImageNet-1K) on MedMNIST datasets",
+  "_checkpoint": "base_ckpt/MedViT_base_im1k.pth",
+
+  "common": {
+    "optimizer": "adamw",
+    "lr_scheduler": "cosine",
+    "warmup_epochs": 3,
+    "seed": 42,
+    "num_workers": 4,
+    "input_size": 224,
+    "augmentation": "augmix",
+    "label_smoothing": 0.1,
+    "gradient_clip": 1.0
+  },
+
+  "tissuemnist": {
+    "num_classes": 8, "task": "multi-class", "train_samples": 165466,
+    "epochs": 20, "batch_size": 32, "lr": 1e-4, "weight_decay": 0.01
+  },
+  "pathmnist": {
+    "num_classes": 9, "task": "multi-class", "train_samples": 89996,
+    "epochs": 20, "batch_size": 32, "lr": 1e-4, "weight_decay": 0.01
+  },
+  "chestmnist": {
+    "num_classes": 14, "task": "multi-label, binary-class", "train_samples": 78468,
+    "epochs": 20, "batch_size": 32, "lr": 1e-4, "weight_decay": 0.01
+  },
+  "dermamnist": {
+    "num_classes": 7, "task": "multi-class", "train_samples": 7007,
+    "epochs": 30, "batch_size": 16, "lr": 5e-5, "weight_decay": 0.05
+  },
+  "octmnist": {
+    "num_classes": 4, "task": "multi-class", "train_samples": 97477,
+    "epochs": 20, "batch_size": 32, "lr": 1e-4, "weight_decay": 0.01
+  },
+  "pneumoniamnist": {
+    "num_classes": 2, "task": "binary-class", "train_samples": 4708,
+    "epochs": 30, "batch_size": 16, "lr": 5e-5, "weight_decay": 0.05
+  },
+  "retinamnist": {
+    "num_classes": 5, "task": "ordinal-regression", "train_samples": 1080,
+    "epochs": 30, "batch_size": 16, "lr": 5e-5, "weight_decay": 0.05
+  },
+  "breastmnist": {
+    "num_classes": 2, "task": "binary-class", "train_samples": 546,
+    "epochs": 30, "batch_size": 16, "lr": 5e-5, "weight_decay": 0.05
+  },
+  "bloodmnist": {
+    "num_classes": 8, "task": "multi-class", "train_samples": 11959,
+    "epochs": 25, "batch_size": 16, "lr": 1e-4, "weight_decay": 0.05
+  },
+  "organamnist": {
+    "num_classes": 11, "task": "multi-class", "train_samples": 34561,
+    "epochs": 20, "batch_size": 32, "lr": 1e-4, "weight_decay": 0.01
+  },
+  "organcmnist": {
+    "num_classes": 11, "task": "multi-class", "train_samples": 12975,
+    "epochs": 25, "batch_size": 16, "lr": 1e-4, "weight_decay": 0.05
+  },
+  "organsmnist": {
+    "num_classes": 11, "task": "multi-class", "train_samples": 13932,
+    "epochs": 25, "batch_size": 16, "lr": 1e-4, "weight_decay": 0.05
+  }
+}

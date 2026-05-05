@@ -1,0 +1,57 @@
+============================================================
+Fine-tuning MedViT_base on ISIC
+============================================================
+Device: cuda:0
+Epochs: 30 | Batch: 16 | LR: 0.0001 | WD: 0.05
+Warmup: 5 | Label Smoothing: 0.1
+Classes: 9 | Checkpoint: base_ckpt/MedViT_base_im1k.pth
+Optimizer: AdamW (backbone_lr=1.0e-05, head_lr=1.0e-04)
+Scheduler: Cosine with 5 warmup epochs
+Train: 1903, Val: 336, Test: 118
+
+Epoch [1/30]  Loss: 1.8030  Train Acc: 42.32%  Val AUC: 0.8884  Val Acc: 58.33%  LR: 2.00e-05
+  -> Saved best model (Val AUC: 0.8884)
+Epoch [2/30]  Loss: 1.4917  Train Acc: 55.93%  Val AUC: 0.9248  Val Acc: 63.10%  LR: 4.00e-05
+  -> Saved best model (Val AUC: 0.9248)
+Epoch [3/30]  Loss: 1.4598  Train Acc: 57.73%  Val AUC: 0.9057  Val Acc: 64.58%  LR: 6.00e-05
+Epoch [4/30]  Loss: 1.4539  Train Acc: 58.69%  Val AUC: 0.8834  Val Acc: 58.93%  LR: 8.00e-05
+Epoch [5/30]  Loss: 1.4182  Train Acc: 60.49%  Val AUC: 0.8973  Val Acc: 63.39%  LR: 1.00e-04
+  [Checkpoint] Epoch 5 Test AUC: 0.8583  Test Acc: 54.24%
+Epoch [6/30]  Loss: 1.3175  Train Acc: 63.45%  Val AUC: 0.9116  Val Acc: 57.44%  LR: 9.96e-05
+Epoch [7/30]  Loss: 1.3321  Train Acc: 62.66%  Val AUC: 0.9519  Val Acc: 71.43%  LR: 9.84e-05
+  -> Saved best model (Val AUC: 0.9519)
+Epoch [8/30]  Loss: 1.2724  Train Acc: 65.41%  Val AUC: 0.9331  Val Acc: 61.90%  LR: 9.65e-05
+Epoch [9/30]  Loss: 1.2039  Train Acc: 68.33%  Val AUC: 0.9449  Val Acc: 66.67%  LR: 9.38e-05
+Epoch [10/30]  Loss: 1.1747  Train Acc: 68.75%  Val AUC: 0.9464  Val Acc: 70.83%  LR: 9.05e-05
+  [Checkpoint] Epoch 10 Test AUC: 0.8856  Test Acc: 49.15%
+Epoch [11/30]  Loss: 1.1361  Train Acc: 71.98%  Val AUC: 0.9374  Val Acc: 67.26%  LR: 8.64e-05
+Epoch [12/30]  Loss: 1.0822  Train Acc: 73.41%  Val AUC: 0.9445  Val Acc: 72.02%  LR: 8.19e-05
+Epoch [13/30]  Loss: 1.0859  Train Acc: 73.15%  Val AUC: 0.9474  Val Acc: 71.13%  LR: 7.68e-05
+Epoch [14/30]  Loss: 1.0173  Train Acc: 76.43%  Val AUC: 0.9431  Val Acc: 65.48%  LR: 7.13e-05
+Epoch [15/30]  Loss: 1.0040  Train Acc: 76.64%  Val AUC: 0.9532  Val Acc: 69.94%  LR: 6.55e-05
+  [Checkpoint] Epoch 15 Test AUC: 0.9270  Test Acc: 56.78%
+  -> Saved best model (Val AUC: 0.9532)
+Epoch [16/30]  Loss: 0.9985  Train Acc: 76.59%  Val AUC: 0.9527  Val Acc: 69.35%  LR: 5.94e-05
+Epoch [17/30]  Loss: 0.9445  Train Acc: 80.08%  Val AUC: 0.9528  Val Acc: 69.05%  LR: 5.31e-05
+Epoch [18/30]  Loss: 0.8910  Train Acc: 81.89%  Val AUC: 0.9557  Val Acc: 72.32%  LR: 4.69e-05
+  -> Saved best model (Val AUC: 0.9557)
+Epoch [19/30]  Loss: 0.8862  Train Acc: 82.20%  Val AUC: 0.9542  Val Acc: 73.81%  LR: 4.06e-05
+Epoch [20/30]  Loss: 0.8720  Train Acc: 82.04%  Val AUC: 0.9540  Val Acc: 72.02%  LR: 3.45e-05
+  [Checkpoint] Epoch 20 Test AUC: 0.9315  Test Acc: 56.78%
+Epoch [21/30]  Loss: 0.8406  Train Acc: 84.90%  Val AUC: 0.9544  Val Acc: 71.43%  LR: 2.87e-05
+Epoch [22/30]  Loss: 0.8324  Train Acc: 85.33%  Val AUC: 0.9551  Val Acc: 71.13%  LR: 2.32e-05
+Epoch [23/30]  Loss: 0.8216  Train Acc: 85.49%  Val AUC: 0.9545  Val Acc: 72.02%  LR: 1.81e-05
+Epoch [24/30]  Loss: 0.7780  Train Acc: 86.76%  Val AUC: 0.9547  Val Acc: 72.92%  LR: 1.36e-05
+Epoch [25/30]  Loss: 0.7769  Train Acc: 87.45%  Val AUC: 0.9552  Val Acc: 72.62%  LR: 9.55e-06
+  [Checkpoint] Epoch 25 Test AUC: 0.9308  Test Acc: 63.56%
+Epoch [26/30]  Loss: 0.7652  Train Acc: 88.08%  Val AUC: 0.9532  Val Acc: 72.92%  LR: 6.18e-06
+Epoch [27/30]  Loss: 0.7442  Train Acc: 89.46%  Val AUC: 0.9538  Val Acc: 72.32%  LR: 3.51e-06
+Epoch [28/30]  Loss: 0.7720  Train Acc: 88.40%  Val AUC: 0.9541  Val Acc: 73.21%  LR: 1.57e-06
+Epoch [29/30]  Loss: 0.7632  Train Acc: 88.40%  Val AUC: 0.9526  Val Acc: 72.92%  LR: 3.94e-07
+Epoch [30/30]  Loss: 0.7523  Train Acc: 88.24%  Val AUC: 0.9537  Val Acc: 72.62%  LR: 0.00e+00
+  [Checkpoint] Epoch 30 Test AUC: 0.9298  Test Acc: 61.86%
+
+Fine-tuning complete in 0:31:43
+Best Val AUC: 0.9557  Best Val Acc: 72.32%
+FINAL TEST => AUC: 0.9259  Acc: 59.32%
+Log saved to: results_finetune/isic/log_isic_30ep_0.0001lr.json

@@ -1,0 +1,47 @@
+============================================================
+Fine-tuning MedViT_base on MIMIC_CXR
+============================================================
+Device: cuda:3
+Epochs: 20 | Batch: 8 | LR: 5e-05 | WD: 0.01
+Warmup: 3 | Label Smoothing: 0.1
+Classes: 2 | Checkpoint: base_ckpt/MedViT_base_im1k.pth
+Optimizer: AdamW (backbone_lr=5.0e-06, head_lr=5.0e-05)
+Scheduler: Cosine with 3 warmup epochs
+Train: 69103, Val: 8771, Test: 8691
+
+Epoch [1/20]  Loss: 0.3090  Train Acc: 95.83%  Val AUC: 0.5484  Val Acc: 96.84%  LR: 1.67e-05
+  -> Saved best model (Val AUC: 0.5484)
+Epoch [2/20]  Loss: 0.2744  Train Acc: 97.06%  Val AUC: 0.6357  Val Acc: 96.84%  LR: 3.33e-05
+  -> Saved best model (Val AUC: 0.6357)
+Epoch [3/20]  Loss: 0.2729  Train Acc: 97.06%  Val AUC: 0.6538  Val Acc: 96.84%  LR: 5.00e-05
+  -> Saved best model (Val AUC: 0.6538)
+Epoch [4/20]  Loss: 0.2715  Train Acc: 97.06%  Val AUC: 0.6841  Val Acc: 96.84%  LR: 4.96e-05
+  -> Saved best model (Val AUC: 0.6841)
+Epoch [5/20]  Loss: 0.2708  Train Acc: 97.06%  Val AUC: 0.6824  Val Acc: 96.84%  LR: 4.83e-05
+  [Checkpoint] Epoch 5 Test AUC: 0.6250  Test Acc: 96.73%
+Epoch [6/20]  Loss: 0.2701  Train Acc: 97.06%  Val AUC: 0.7253  Val Acc: 96.84%  LR: 4.63e-05
+  -> Saved best model (Val AUC: 0.7253)
+Epoch [7/20]  Loss: 0.2697  Train Acc: 97.06%  Val AUC: 0.7001  Val Acc: 96.84%  LR: 4.35e-05
+Epoch [8/20]  Loss: 0.2694  Train Acc: 97.06%  Val AUC: 0.7196  Val Acc: 96.84%  LR: 4.01e-05
+Epoch [9/20]  Loss: 0.2693  Train Acc: 97.06%  Val AUC: 0.7271  Val Acc: 96.84%  LR: 3.61e-05
+  -> Saved best model (Val AUC: 0.7271)
+Epoch [10/20]  Loss: 0.2690  Train Acc: 97.06%  Val AUC: 0.7233  Val Acc: 96.84%  LR: 3.18e-05
+  [Checkpoint] Epoch 10 Test AUC: 0.6688  Test Acc: 96.73%
+Epoch [11/20]  Loss: 0.2686  Train Acc: 97.06%  Val AUC: 0.7391  Val Acc: 96.84%  LR: 2.73e-05
+  -> Saved best model (Val AUC: 0.7391)
+Epoch [12/20]  Loss: 0.2686  Train Acc: 97.06%  Val AUC: 0.7340  Val Acc: 96.84%  LR: 2.27e-05
+Epoch [13/20]  Loss: 0.2684  Train Acc: 97.06%  Val AUC: 0.7351  Val Acc: 96.84%  LR: 1.82e-05
+Epoch [14/20]  Loss: 0.2680  Train Acc: 97.06%  Val AUC: 0.7272  Val Acc: 96.84%  LR: 1.39e-05
+Epoch [15/20]  Loss: 0.2676  Train Acc: 97.06%  Val AUC: 0.7293  Val Acc: 96.84%  LR: 9.93e-06
+  [Checkpoint] Epoch 15 Test AUC: 0.6850  Test Acc: 96.73%
+Epoch [16/20]  Loss: 0.2678  Train Acc: 97.06%  Val AUC: 0.7356  Val Acc: 96.84%  LR: 6.52e-06
+Epoch [17/20]  Loss: 0.2676  Train Acc: 97.06%  Val AUC: 0.7297  Val Acc: 96.84%  LR: 3.74e-06
+Epoch [18/20]  Loss: 0.2677  Train Acc: 97.06%  Val AUC: 0.7310  Val Acc: 96.84%  LR: 1.69e-06
+Epoch [19/20]  Loss: 0.2677  Train Acc: 97.06%  Val AUC: 0.7315  Val Acc: 96.84%  LR: 4.26e-07
+Epoch [20/20]  Loss: 0.2677  Train Acc: 97.06%  Val AUC: 0.7310  Val Acc: 96.84%  LR: 0.00e+00
+  [Checkpoint] Epoch 20 Test AUC: 0.6828  Test Acc: 96.73%
+
+Fine-tuning complete in 13:33:50
+Best Val AUC: 0.7391  Best Val Acc: 96.84%
+FINAL TEST => AUC: 0.6780  Acc: 96.73%
+Log saved to: results_finetune/mimic_cxr/log_mimic_cxr_20ep_5e-05lr.json
